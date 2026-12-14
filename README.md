@@ -2,6 +2,8 @@
 
 Protótipo da Parsero para o controle geral da academia PrimeFitness (unidade Praia Grande). Todos os dados são fictícios e as alterações ficam no navegador. Não inserir informações reais de alunos.
 
+Publicado em https://primefitness.parsero.co
+
 ## Executar
 
 Abra `index.html` no navegador. `node build.mjs` gera `PrimeFitness.html`, dois níveis acima, um arquivo único para enviar ou abrir em outro computador (as fontes vêm do Google Fonts; sem internet, usa a fonte do sistema).
